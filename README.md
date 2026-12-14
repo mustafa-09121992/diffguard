@@ -20,6 +20,16 @@ python3 -m diffguard verify before.db after.db \
   --html report.html
 ```
 
+## Use as an AI Agent Skill (Claude Code / Codex / Cursor / Agensi.io)
+This repository ships with a ready-to-use Agent Skill package:
+- Root skill manifest: [`SKILL.md`](SKILL.md)
+- Self-contained marketplace bundle: [`skill/diffguard/`](skill/diffguard/) (`SKILL.md`, `scripts/run_diffguard.py`, `references/invariants.md`, and `LISTING.md`)
+
+```bash
+# Run via the self-contained skill launcher (JSON output for agents)
+python3 skill/diffguard/scripts/run_diffguard.py demo --json --html migration_report.html
+```
+
 ## Tests
 ```bash
 python3 -m unittest discover -s tests -v
